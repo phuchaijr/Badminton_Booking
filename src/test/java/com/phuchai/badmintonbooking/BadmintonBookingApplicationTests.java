@@ -1,4 +1,4 @@
-package com.phuchai.badminton_booking;
+package com.phuchai.badmintonbooking;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
