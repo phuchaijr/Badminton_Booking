@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Màu nền chính -->
+    <color name="bg_main">#0B0E09</color>
+    <color name="bg_card">#161B13</color>
+    <color name="bg_input">#1E241B</color>
+    <color name="bg_card_selected">#232E15</color>
+
+    <!-- Màu nhấn Xanh Neon chủ đạo -->
+    <color name="neon_green">#C6FF00</color>
+    <color name="neon_green_pressed">#9ECC00</color>
+    <color name="neon_green_alpha20">#33C6FF00</color>
+
+    <!-- Màu chữ -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9AA396</color>
+    <color name="text_on_neon">#0B0E09</color>
+
+    <!-- Màu viền & Trạng thái -->
+    <color name="stroke_default">#2A3325</color>
+    <color name="status_success">#00E676</color>
+    <color name="status_warning">#FFAB00</color>
+    <color name="status_danger">#FF5252</color>
+</resources>

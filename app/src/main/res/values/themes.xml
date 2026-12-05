@@ -1,0 +1,36 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Đổi parent thành NoActionBar -->
+    <style name="Theme.SmashArenaApp" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Giữ nguyên cấu hình cũ -->
+        <item name="android:statusBarColor">#0B0E09</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowBackground">#0B0E09</item>
+        <item name="colorPrimary">#CCFF00</item>
+        <item name="colorOnPrimary">#0B0E09</item>
+
+        <!-- THÊM MỚI: Áp dụng hiệu ứng trượt ngang cho mọi Activity -->
+        <item name="android:windowAnimationStyle">@style/SmashActivityAnimation</item>
+    </style>
+
+    <!-- GIỮ NGUYÊN: Style bo góc ảnh sân & avatar -->
+    <style name="ShapeAppearance.Rounded14" parent="">
+        <item name="cornerSize">14dp</item>
+    </style>
+    <style name="ShapeAppearance.Circle" parent="">
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- THÊM MỚI: Style chuyển cảnh Activity -->
+    <style name="SmashActivityAnimation" parent="@android:style/Animation.Activity">
+        <item name="android:activityOpenEnterAnimation">@anim/slide_in_right</item>
+        <item name="android:activityOpenExitAnimation">@anim/slide_out_left</item>
+        <item name="android:activityCloseEnterAnimation">@anim/slide_in_left</item>
+        <item name="android:activityCloseExitAnimation">@anim/slide_out_right</item>
+    </style>
+
+    <!-- THÊM MỚI: Style bật nảy cho Popup Dialog -->
+    <style name="SmashDialogAnimation">
+        <item name="android:windowEnterAnimation">@anim/dialog_enter</item>
+        <item name="android:windowExitAnimation">@anim/dialog_exit</item>
+    </style>
+</resources>

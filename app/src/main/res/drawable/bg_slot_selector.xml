@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Khi đang được chọn: Nền xanh neon -->
+    <item android:state_selected="true">
+        <shape>
+            <solid android:color="#CCFF00"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+    <!-- Trạng thái bình thường: Nền tối có viền xám nhẹ -->
+    <item>
+        <shape>
+            <solid android:color="#161B13"/>
+            <stroke android:width="1dp" android:color="#232820"/>
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+</selector>
